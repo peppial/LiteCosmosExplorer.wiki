@@ -15,7 +15,8 @@ A cross-platform client explorer for Microsoft Azure CosmosDB (Windows, MacOS, L
 - Save the last executed queries (they are saved automatically and available in a dropdown)
 
 ## How to Download
-Win-x64, macOS-x64, macOS-arm64 and linux-x64 pre-built binaries can be found on Releases page.
+Win-x64, macOS-x64, macOS-arm64 and linux-x64 pre-built binaries can be found on [Releases](https://github.com/peppial/LiteCosmosExplorer/releases/) page.
+
 
 ## How to run
 Windows
